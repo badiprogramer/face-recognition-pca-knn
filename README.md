@@ -123,9 +123,18 @@ The model performs well on images captured in conditions similar to the training
 
 # Running the Project
 
-1. Prepare the dataset inside RAW/
-2. Configure parameters in config.py
-3. Run:
+1. Prepare the dataset inside the `RAW/` directory.
+2. Configure the parameters in `config.py`.
+3. Run the following commands:
+
 ```bash
 python process_and_split.py
 python train.py
+```
+
+4. Add images to the `data/PREDICT/` directory.
+5. Run the prediction script:
+
+```bash
+python predict.py
+```
