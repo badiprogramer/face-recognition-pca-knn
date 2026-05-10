@@ -1,0 +1,12 @@
+The model achieves very good performance on images collected directly for the dataset. 
+However, its ability to generalize to significantly different images of the same person is limited.
+
+The main limitations come from the PCA + KNN approach itself:
+
+- PCA is highly sensitive to pixel-level differences, therefore changes in lighting, hairstyle, facial hair, age or image quality can strongly affect the prediction
+- the dataset is relatively small and homogeneous (mostly frontal face images captured in similar conditions)
+- the project does not use data augmentation or deep learning techniques, which limits robustness and generalization
+
+The system performs best when predicting images captured in conditions similar to the training dataset.
+
+The project was created mainly for educational purposes as part of the Biometrics course.
